@@ -1,0 +1,22 @@
+#root {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/congrats-card-bg.png');
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+* {
+  text-align: center;
+  font-family: robato;
+}
+.container {
+  background-color: #cffafe;
+}
+img {
+  padding: 20px;
+}
+p {
+  margin-left: 50px;
+  margin-right: 50px;
+}
